@@ -14,6 +14,13 @@ Every module ships four things:
 
 Reports render to a public site via Quarto + GitHub Pages → **https://chaoticcuriosity-io.github.io/cv-explorations**.
 
+## Learn it with an AI tutor
+
+Clone the repo, open the folder in Claude Code, Codex, Cursor or any coding agent, and say
+**"run me through this"**. The agent follows [AGENTS.md](AGENTS.md): it teaches one module at a
+time, asks you questions, has you predict results before running them, and keeps your progress
+in `state/progress.md`. No GPU? It walks you through the committed results instead.
+
 ## Why this exists
 
 To onboard the author — and others — to *how these capabilities actually work*,
@@ -65,6 +72,9 @@ quarto preview        # view reports locally
 ```
 
 ## Licensing note
+
+This repo's own code and writing are MIT licensed (see [`LICENSE`](LICENSE)). The models it
+downloads keep their own licenses:
 
 Models span permissive (Apache/MIT: RF-DETR, SAM 2.1, SigLIP 2, DINOv2,
 Florence-2) and copyleft (AGPL-3.0: Ultralytics YOLO/SAM-pose). Each benchmark

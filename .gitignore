@@ -29,3 +29,6 @@ Thumbs.db
 
 /.quarto/
 **/*.quarto_ipynb
+
+# --- Learner progress (the AI tutor writes this; the template stays tracked) ---
+state/progress.md
